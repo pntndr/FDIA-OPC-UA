@@ -8,4 +8,4 @@ Un attacco FDIA (*False Data Injection*) inietta valori alterati nelle variabili
 Simulazione del processo fisico in Factory I/O, con logica di controllo implementata tramite PLC virtuale in CODESYS (con server OPC UA integrato) e difesa basata su osservatore fisico.
 
 ## Video dimostrativo
-(./dimostrazione_funzionamento_testbed.mp4)
+[Watch the video](./dimostrazione_funzionamento_testbed.mp4)
