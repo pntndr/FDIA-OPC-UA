@@ -1,0 +1,36 @@
+14/11/2026 -- 11:51:39 - <Notice> - This is Suricata version 6.0.4 RELEASE running in USER mode
+14/11/2026 -- 11:51:39 - <Info> - CPUs/cores online: 8
+14/11/2026 -- 11:51:39 - <Info> - fast output device (regular) initialized: fast.log
+14/11/2026 -- 11:51:39 - <Info> - eve-log output device (regular) initialized: eve.json
+14/11/2026 -- 11:51:39 - <Info> - stats output device (regular) initialized: stats.log
+14/11/2026 -- 11:51:39 - <Info> - 1 rule files processed. 3 rules successfully loaded, 0 rules failed
+14/11/2026 -- 11:51:39 - <Info> - Threshold config parsed: 0 rule(s) found
+14/11/2026 -- 11:51:39 - <Info> - 3 signatures processed. 0 are IP-only rules, 1 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+14/11/2026 -- 11:51:39 - <Warning> - [ERRCODE: SC_WARN_POOR_RULE(276)] - rule 9000003: SYN-only to port(s) 4840:4840 w/o direction specified, disabling for toclient direction
+14/11/2026 -- 11:51:39 - <Error> - [ERRCODE: SC_ERR_UNIMPLEMENTED(88)] - datalink type 276 not (yet) supported in module PcapFile.
+14/11/2026 -- 11:51:39 - <Warning> - [ERRCODE: SC_ERR_PCAP_DISPATCH(20)] - Failed to init pcap file semantic_attack.pcap, skipping
+14/11/2026 -- 11:51:39 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+14/11/2026 -- 11:51:39 - <Notice> - all 9 packet processing threads, 4 management threads initialized, engine started.
+14/11/2026 -- 11:51:39 - <Error> - [ERRCODE: SC_ERR_INVALID_ARGUMENT(13)] - pcap file reader thread failed to initialize
+14/11/2026 -- 11:51:39 - <Notice> - Signal Received.  Stopping engine.
+14/11/2026 -- 11:51:39 - <Info> - time elapsed 0.075s
+14/11/2026 -- 11:51:39 - <Info> - Alerts: 0
+14/11/2026 -- 11:51:40 - <Info> - cleaning up signature grouping structure... complete
+14/11/2026 -- 12:28:23 - <Notice> - This is Suricata version 6.0.4 RELEASE running in USER mode
+14/11/2026 -- 12:28:23 - <Info> - CPUs/cores online: 8
+14/11/2026 -- 12:28:23 - <Info> - fast output device (regular) initialized: fast.log
+14/11/2026 -- 12:28:23 - <Info> - eve-log output device (regular) initialized: eve.json
+14/11/2026 -- 12:28:23 - <Info> - stats output device (regular) initialized: stats.log
+14/11/2026 -- 12:28:23 - <Info> - 1 rule files processed. 3 rules successfully loaded, 0 rules failed
+14/11/2026 -- 12:28:23 - <Info> - Threshold config parsed: 0 rule(s) found
+14/11/2026 -- 12:28:23 - <Info> - 3 signatures processed. 0 are IP-only rules, 1 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+14/11/2026 -- 12:28:23 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+14/11/2026 -- 12:28:23 - <Notice> - all 9 packet processing threads, 4 management threads initialized, engine started.
+14/11/2026 -- 12:28:23 - <Info> - Starting file run for semantic_attack.pcap
+14/11/2026 -- 12:28:23 - <Info> - No packets with invalid checksum, assuming checksum offloading is NOT used
+14/11/2026 -- 12:28:23 - <Info> - pcap file semantic_attack.pcap end of file reached (pcap err code 0)
+14/11/2026 -- 12:28:23 - <Notice> - Signal Received.  Stopping engine.
+14/11/2026 -- 12:28:23 - <Info> - time elapsed 0.130s
+14/11/2026 -- 12:28:23 - <Notice> - Pcap-file module read 1 files, 2622 packets, 427738 bytes
+14/11/2026 -- 12:28:23 - <Info> - Alerts: 0
+14/11/2026 -- 12:28:23 - <Info> - cleaning up signature grouping structure... complete

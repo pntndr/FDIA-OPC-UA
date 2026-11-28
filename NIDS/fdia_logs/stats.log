@@ -1,0 +1,36 @@
+------------------------------------------------------------------------------------
+Date: 11/14/2026 -- 11:51:39 (uptime: 0d, 00h 00m 00s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+tcp.memuse                                    | Total                     | 4849664
+tcp.reassembly_memuse                         | Total                     | 786432
+flow.memuse                                   | Total                     | 7394304
+------------------------------------------------------------------------------------
+Date: 11/14/2026 -- 12:28:23 (uptime: 0d, 00h 00m 00s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+decoder.pkts                                  | Total                     | 2622
+decoder.bytes                                 | Total                     | 427738
+decoder.ipv4                                  | Total                     | 2622
+decoder.ethernet                              | Total                     | 2622
+decoder.tcp                                   | Total                     | 2622
+decoder.avg_pkt_size                          | Total                     | 163
+decoder.max_pkt_size                          | Total                     | 993
+flow.tcp                                      | Total                     | 1
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 1
+tcp.sessions                                  | Total                     | 1
+tcp.syn                                       | Total                     | 1
+tcp.synack                                    | Total                     | 1
+tcp.overlap                                   | Total                     | 7
+app_layer.flow.failed_tcp                     | Total                     | 1
+flow.mgr.full_hash_pass                       | Total                     | 1
+flow.spare                                    | Total                     | 9900
+flow.mgr.rows_maxlen                          | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 1
+flow.mgr.flows_notimeout                      | Total                     | 1
+tcp.memuse                                    | Total                     | 4849664
+tcp.reassembly_memuse                         | Total                     | 786432
+flow.memuse                                   | Total                     | 7394304
